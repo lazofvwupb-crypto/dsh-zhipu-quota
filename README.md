@@ -32,8 +32,10 @@ New-Item -ItemType Junction -Path "$env:USERPROFILE\.dsh\profiles\desktop\node_m
 **方式 B：从 Git 安装**
 
 ```bash
-dsh plugin --profile desktop add github:<user>/dsh-zhipu-quota
+dsh plugin --profile desktop add git+https://github.com/lazofvwupb-crypto/dsh-zhipu-quota
 ```
+
+已提交到 dsh.so 注册表（2026-12-14，条目审核中），收录后可以在 DSH 的「插件市场」里直接搜 `zhipu-quota` 安装。
 
 ## 配置
 
