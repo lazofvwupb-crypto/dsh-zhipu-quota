@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Zhipu GLM quota",
+    "description": "A sidebar page showing Zhipu GLM account balance, resource-package remainder, measured burn rate and projected runway at a glance.",
+    "detail": "docs/DETAIL.md"
+  }
+}

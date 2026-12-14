@@ -1,0 +1,44 @@
+{
+  "name": "dsh-zhipu-quota",
+  "version": "0.1.0",
+  "description": "智谱 GLM 额度可视化：余额、资源包剩余、实测消耗速度与预计可用时间，常驻左栏一个页面。",
+  "license": "MIT",
+  "author": "lazofvwupb-crypto",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "docs", "icon.svg"],
+  "keywords": [
+    "dsh-plugin",
+    "dsh",
+    "deepseek-harness",
+    "zhipu",
+    "bigmodel",
+    "glm",
+    "quota",
+    "usage",
+    "balance",
+    "sidebar"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lazofvwupb-crypto/dsh-zhipu-quota.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lazofvwupb-crypto/dsh-zhipu-quota/issues"
+  },
+  "homepage": "https://github.com/lazofvwupb-crypto/dsh-zhipu-quota#readme",
+  "engines": { "dsh": "^0.2.0-rc.1 || ^0.3.0-rc.1" },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-layout", "@deepseek-ai/dsh-client-ui-sidebar"]
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "智谱 GLM 额度",
+    "description": "左侧导航里的独立页面：一屏看尽智谱 GLM 的账户余额、资源包剩余、消耗速度与预计可用时间。",
+    "detail": "docs/DETAIL.md"
+  }
+}

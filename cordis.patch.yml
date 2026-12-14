@@ -1,0 +1,5 @@
+# 智谱 GLM 额度 bundle 层：挂载代理 open.bigmodel.cn 的宿主路由，
+# 以及注册进左栏的客户端页面。
+- insert:
+    - id: zhipu-quota
+      name: dsh-zhipu-quota
